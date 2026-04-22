@@ -1,37 +1,40 @@
+# StudyNotionn-MERN - Advanced MERN Learning Management System
 
-#  Study Notion
+An Ed-tech platform that provides courses ranging from basic development to AI and DevOps. Built using the MERN stack for a seamless learning experience.
 
- An Ed-tech platform that provides courses ranging from basic development to AI and DevOps. Built using MERN stack.
-## Tech Stack
+## 🚀 Live Demo
+**Frontend:** [https://study-notionn-mern.vercel.app](https://study-notionn-mern.vercel.app)
 
-**Client:** 
-- React.js
-- Tailwind CSS
-- Redux toolkit
+---
 
-**Server:** 
-- Node.js -  Express.js
-- MongoDB
-- Rest API
+## ✨ Features
 
-## Features
+- **Authentication and Authorization:** Secure login/signup with role-based access (Instructor/Student).
+- **OTP Verification:** Verification of email using OTP before signup for security.
+- **Instructor Dashboard:** Dedicated space for instructors to create, edit, and monitor course progress.
+- **Student Progress:** Interactive progress bar for courses enrolled by students.
+- **Secure Payments:** Integration with Razorpay Payment Gateway (Test Mode).
+- **Profile Management:** Full profile updation including image upload and details.
+- **JWT Authentication:** Secure sessions using JSON Web Tokens.
+- **Data Security:** Password encryption using Bcrypt and protected routes.
+- **Responsive UI:** Fully mobile-responsive design built with Tailwind CSS.
 
-- Authentication and Authorization of user
-- Payment Gateway ( Razor pay )
-- Responsive
-- Verification of email before signup
-- Protected Routes 
-- Profile updations 
-- Instructor dashboard to monitor course progress
-- Progress bar for courses enrolled by students
-- JWT for keeping the user logged In
-- Encryption of password 
-- Verification and acknowledgment using OTP
-- Validated Forms 
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React.js, Redux Toolkit, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+- **Cloud Storage:** Cloudinary (for media files)
+- **Deployment:** Vercel (Frontend), Render (Backend)
+
+---
+
+## 📦 Installation & Setup
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/malikanu09/StudyNotionn-MERN-.git](https://github.com/malikanu09/StudyNotionn-MERN-.git)
 
 
-## Deployment
-
-Frontend - Vercel: https://studynotionbyaditya.vercel.app
-
-Backend - Render
